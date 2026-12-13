@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "Fast bolt",
+    "description": "Adds a lightning bolt toggle beside the model selector to enable server-side Fast Mode for supported models (GPT and Claude)."
+  }
+}
